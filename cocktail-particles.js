@@ -13,7 +13,7 @@
   var THREE_URL = 'https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js';
   var scriptSrc = (document.currentScript && document.currentScript.src) || location.href;
   function asset(p) { return new URL(p, scriptSrc).href; }
-  var ATLAS_URL = asset('webp/cocktail-photo-atlas.webp?v=1'); // 換圖集記得改 v
+  var ATLAS_URL = asset('webp/cocktail-photo-atlas.webp?v=2'); // 換圖集記得改 v
   var IMG_W = 900, IMG_H = 1125;        // 照片尺寸（4:5）
   var POS_X = 0.5, POS_Y = 0.55;        // 與 CSS .cs-photo 的 object-position 一致，粒子才疊得上照片
   // 每杯 [照片, 圖集位置 [x, y, w, h], 杯子在照片裡的位置 [x, y, w, h]（0–1）]；順序＝酒單順序
@@ -28,7 +28,7 @@
     ['webp/cocktail-photo-trinity.webp', [180, 294, 180, 206], [0.1944, 0.2604, 0.6111, 0.56]],
     ['webp/cocktail-photo-orange-valley.webp', [396, 250, 108, 250], [0.3478, 0.2596, 0.3033, 0.5609]],
     ['webp/cocktail-photo-wings-on-field.webp', [540, 288, 180, 212], [0.2033, 0.2596, 0.5933, 0.56]],
-    ['webp/cocktail-photo-wave.webp', [720, 258, 180, 242], [0.24, 0.2596, 0.52, 0.56]],
+    ['webp/cocktail-photo-wave.webp', [735, 250, 149, 250], [0.2911, 0.2596, 0.4178, 0.56]],
     ['webp/cocktail-photo-tokyo-banana.webp', [902, 250, 176, 250], [0.2533, 0.2596, 0.4933, 0.5609]],
     ['webp/cocktail-photo-sunday-morning.webp', [6, 500, 168, 250], [0.2644, 0.2604, 0.4711, 0.56]],
     ['webp/cocktail-photo-destination.webp', [180, 577, 180, 173], [0.1367, 0.2604, 0.7278, 0.5591]],
