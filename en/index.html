@@ -2188,15 +2188,6 @@
     .menu-header p { color: var(--grey-light); font-size: 0.88rem; }
 
     /* category tabs */
-    #menu .menu-header { margin-bottom: .4rem; }
-    #dining-budget { width: calc(100% - 2.5rem); max-width: 42rem; margin: 0 auto 1.5rem; scroll-margin-top: 100px; color: var(--grey-light); font-size: .92rem; line-height: 1.7; }
-    #dining-budget summary { color: var(--gold); text-align: center; cursor: pointer; padding: .65rem 0; }
-    #dining-budget p { margin-top: .75rem; color: #c8c3b9; }
-    #dining-budget summary:focus-visible, .budget-controls select:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-    #dining-budget output { display: block; color: var(--gold); margin-top: 1rem; font-variant-numeric: tabular-nums; }
-    .budget-controls { display: flex; flex-wrap: wrap; gap: .75rem; }
-    .budget-controls label { flex: 1 1 auto; }
-    .budget-controls select { display: block; width: 100%; margin-top: .25rem; min-height: 44px; padding: .6rem; background: #191916; color: #fff; font-size: 1rem; border: 1px solid var(--gold); border-radius: 4px; }
     .menu-tabs {
       display: flex;
       gap: 0;
@@ -4192,11 +4183,6 @@
         <p>Minimum NT$600 per person, plus 10% service. <a href="#booking" style="color:inherit">Book a table</a></p>
       </div>
 
-      <details id="dining-budget">
-        <summary>Estimate your group bill</summary>
-        <p>At the minimum, that’s NT$660 per person including service. For 4, 6, 8 or 10 guests, the totals are NT$2,640, NT$3,960, NT$5,280 and NT$6,600 respectively. Your bill depends on what you order.</p>
-        <p>For example, a ribeye steak (NT$800), half chicken (NT$480), wagyu rice pot (NT$420), shrimp and clam pasta (NT$400) and smoked salmon salad (NT$400) come to NT$2,500, or NT$2,750 with service. This is an à la carte example, not a set menu.</p>
-      </details>
       <!-- TABS -->
       <div class="menu-tabs" role="tablist" aria-label="Menu categories">
         <button class="tab-btn active" id="tab-btn-salad" role="tab" aria-selected="true" aria-controls="tab-salad" tabindex="0" onclick="showTab('salad', this)">Salads</button>
@@ -5020,7 +5006,7 @@
         </details>
         <details class="faq-item">
           <summary><h3>What is the minimum charge?</h3></summary>
-          <div class="faq-answer">There is a minimum charge of NT$600 per person, plus a 10% service charge.<p>At the minimum, that’s NT$660 per person including service. For 4, 6, 8 or 10 guests, the totals are NT$2,640, NT$3,960, NT$5,280 and NT$6,600 respectively. Your bill depends on what you order. <a href="#dining-budget">Estimate your group bill</a></p></div>
+          <div class="faq-answer">There is a minimum charge of NT$600 per person, plus a 10% service charge.<p>At the minimum, that’s NT$660 per person including service. For 4, 6, 8 or 10 guests, the totals are NT$2,640, NT$3,960, NT$5,280 and NT$6,600 respectively. Your bill depends on what you order.</p><p>For example, a ribeye steak (NT$800), half chicken (NT$480), wagyu rice pot (NT$420), shrimp and clam pasta (NT$400) and smoked salmon salad (NT$400) come to NT$2,500, or NT$2,750 with service. This is an à la carte example, not a set menu.</p></div>
         </details>
         <details class="faq-item">
           <summary><h3>How can I make a reservation?</h3></summary>
@@ -5641,7 +5627,6 @@
 
 <script>(function(){function off(){document.documentElement.classList.add('cv-off');}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a)off();},true);window.addEventListener('hashchange',off);})();</script>
 <script src="../cocktail-particles.js?v=20261209" defer></script>
-<script src="../dining-budget.js" defer></script>
 <script src="../hero-logo.js?v=20261111a" defer></script>
 <script>
   /* 畫面外背景圖延遲載入：距離畫面 600px 內才加 .bg-ready 讓 CSS 背景圖生效 */

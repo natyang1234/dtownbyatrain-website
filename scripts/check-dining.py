@@ -31,31 +31,14 @@ def check(browser, language, width):
                        '4 or more' if en else '含 4 人']:
             assert phrase in data, (file, phrase)
         assert 'after 4:00 PM' not in data
-    link = page.locator('a[href="#dining-budget"]')
-    page.locator("#faq").scroll_into_view_if_needed()
-    if not link.evaluate("a => a.closest('details').open"):
-        page.locator('details:has(a[href="#dining-budget"]) summary').click()
-    link.click()
-    panel = page.locator('#dining-budget')
-    panel.locator('output').wait_for(state='visible')
-    assert 'NT$2,640' in panel.locator('output').inner_text()
-    assert 'NT$2,750' in panel.inner_text()
-    selects = panel.locator('select')
-    for n in range(2,15):
-        selects.first.select_option(str(n))
-        for price in [600,800,1000,1200,1500]:
-            selects.last.select_option(str(price))
-            result = panel.locator('output').inner_text()
-            for value in (n*price, n*price//10, n*price*11//10):
-                assert f'NT${value:,}' in result, (n, price, result)
+    assert 'dining-budget' not in page.content()
+    assert page.locator('.budget-controls').count() == 0
+    assert 'NT$2,750' in page.locator('#faq').text_content()
+    assert 'NT$600' in page.locator('#menu .menu-header').text_content()
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
-    assert panel.evaluate('el => el.scrollWidth <= el.clientWidth')
-    page.goto(url + '#dining-budget')
-    page.reload()
-    panel.locator('output').wait_for(state='visible')
     assert page.locator('a[href*="inline.app/booking/"]').count() > 0
     page.close()
-    print('PASS', language or 'zh', width, '65 combinations, deep link, menu and booking facts')
+    print('PASS', language or 'zh', width, 'calculator removed, menu and booking facts intact')
 
 if __name__ == '__main__':
     with sync_playwright() as pw:
