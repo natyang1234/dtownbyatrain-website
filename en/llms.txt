@@ -1,6 +1,6 @@
 # D Town by A Train
 
-> Full version (complete menu + full text of 22 FAQs): https://dtownbyatrain.com/en/llms-full.txt
+> Full version (complete menu + full text of 24 FAQs): https://dtownbyatrain.com/en/llms-full.txt
 
 > A retro British-style gastropub in Taipei's East District ("Alphabet Series" bar). A spacious bar in the East District, about a 1-minute walk from Zhongxiao Fuxing MRT Station Exit 4. An Evening Worth Staying For.
 
@@ -29,9 +29,11 @@
 - Minimum charge: NT$600 per person
 - Service charge: +10%
 - Payment methods: cash, credit card, mobile payment
+- Corkage is NT$800 per bottle of red or white wine and NT$2,200 per bottle of spirits. Both rates are based on a 700 mL bottle.
 
 ## Reservations
 
+- We hold your table for 10 minutes after your reservation time. After that, we will offer the table to guests waiting on-site.
 - By phone: call +886-2-2721-2772 after 5:30 PM
 - Book for 2–14 guests on Inline. For more than 14 guests, please call after 5:30 PM. On Fridays and Saturdays, parties of 4 or more must link a credit card for any time slot.
 - Online: https://inline.app/booking/-NBFXYkdEjNVSH3a2oug:inline-live-1/-NN_nxGgCfzSvaC2Mkj2
@@ -125,6 +127,10 @@ D Town by A Train is located in Da'an District, Taipei. It is an East District g
   - A: D Town's Tea Highball comes in 11 flavours at a flat NT$280: Kishu Plum Wine, Oita Wheat Shochu, Miyazaki Earl Grey Shochu, Huatan Jasmine, Mingjian Four Seasons Oolong, Uji Sencha, Luye Honey-Scented Amber, Yuchi Ruby Black Tea, Emei Oriental Beauty, Lugu Roasted Oolong, and Muzha Tieguanyin. The first three are built on the spirit itself; the other eight start as house-made tea liqueurs infused with gin, then finished as highballs.
 - Q: Can I walk in to D Town by A Train without a reservation?
   - A: Yes, but Friday and Saturday nights and busy holiday periods fill up quickly. To guarantee a seat, call after 5:30 PM at 02-2721-2772 or book online via Inline. Walk-in availability depends on the day.
+- Q: How long will you hold my table?
+  - A: We hold your table for 10 minutes after your reservation time. After that, we will offer the table to guests waiting on-site.
+- Q: How much is corkage?
+  - A: Corkage is NT$800 per bottle of red or white wine and NT$2,200 per bottle of spirits. Both rates are based on a 700 mL bottle.
 - Q: How long is the dining time at D Town by A Train?
   - A: We generally aim to allow around three hours per booking. That is ample for dinner and drinks; for birthdays or gatherings that tend to run longer, let us know when you book and we will do our best to accommodate. This is a guideline rather than a strict limit — during peak hours, staff will let you know in advance if another booking follows.
 - Q: How far in advance should I book at D Town by A Train?
